@@ -22,7 +22,7 @@
 }
 .preview-banner strong { color: var(--color-rose); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: .8rem; margin-right: .15rem; }
 
-.hero-img { object-position: 50% 50%; }
+.hero-img { object-position: 84% 50%; }
 .hero-overlay { background:
     linear-gradient(90deg, rgba(0,0,0,.82) 0%, rgba(0,0,0,.64) 34%, rgba(0,0,0,.24) 58%, rgba(0,0,0,0) 74%); }
 .hero h1 { max-width: 13ch; line-height: 1.02; }
