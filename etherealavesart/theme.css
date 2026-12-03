@@ -60,3 +60,8 @@
 .brand-logo { border-radius: 50%; object-fit: cover; }
 .modal-avatar, .closing-avatar { object-position: 50% 40%; }
 
+
+/* No real owner photo: Meet the Artist is text only (no logo / product photo in its place) */
+.maker--nophoto { padding-top: clamp(3rem, 2rem + 4vw, 5.5rem); }
+.maker--nophoto .maker-grid { grid-template-columns: 1fr; max-width: 760px; margin-left: auto; margin-right: auto; }
+.maker--nophoto .maker-text { padding-top: 0; }
